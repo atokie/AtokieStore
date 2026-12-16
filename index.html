@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+    <title>AtokieStore | MLBB Top Up</title>
+    <meta name="description" content="AtokieStore - Kedai topup Diamond Mobile Legends. Mudah, pantas dan dipercayai.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            ATOKIE<span>STORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="tag">🔥 YOUR TRUSTED TOPUP STORE</div>
+
+                <h1>
+                    POWER UP<br>
+                    YOUR <span>GAME.</span>
+                </h1>
+
+                <p>
+                    Topup Mobile Legends dengan mudah
+                    bersama AtokieStore.
+                </p>
+
+                <a href="#products" class="primary-btn">
+                    BUY DIAMONDS →
+                </a>
+
+                <div class="hero-info">
+                    <div>
+                        <strong>MLBB</strong>
+                        <small>GAME</small>
+                    </div>
+                    <div>
+                        <strong>MANUAL</strong>
+                        <small>TOPUP</small>
+                    </div>
+                    <div>
+                        <strong>SAFE</strong>
+                        <small>ORDER</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="orange-circle"></div>
+                <div class="diamond">
+                    💎
+                </div>
+                <div class="floating-text">MLBB DIAMONDS</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <span>⚡</span>
+                <div>
+                    <h3>Easy Order</h3>
+                    <p>Pesanan mudah dibuat</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span>🔒</span>
+                <div>
+                    <h3>Secure</h3>
+                    <p>Maklumat pelanggan dijaga</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span>🎮</span>
+                <div>
+                    <h3>MLBB Topup</h3>
+                    <p>Khas untuk Mobile Legends</p>
+                </div>
+            </div>
+        </section>
+
+
+<section class="products" id="products">
+    <div class="section-heading">
+        <span class="tag">OUR PRODUCTS</span>
+        <h2>CHOOSE YOUR <span>DIAMONDS</span></h2>
+        <p>Pilih pakej Diamond Mobile Legends anda.</p>
+    </div>
+
+    <div class="product-grid" id="productGrid" aria-live="polite">
+        <p class="products-loading">Loading products...</p>
+    </div>
+</section>
+
+<!-- ORDER FORM -->
+
+<section class="order-section" id="order">
+    <div class="order-container">
+
+        <div class="section-heading">
+            <span class="tag">PLACE YOUR ORDER</span>
+            <h2>COMPLETE YOUR <span>ORDER</span></h2>
+            <p>Isi maklumat dengan betul sebelum menghantar pesanan.</p>
+        </div>
+
+        <form id="orderForm">
+
+            <div class="selected-product">
+                <span>PAKEJ DIPILIH</span>
+                <h3 id="selectedPackage">Belum dipilih</h3>
+                <strong id="selectedPrice">RM0.00</strong>
+            </div>
+
+            <label for="playerId">Player ID</label>
+            <input
+                type="text"
+                id="playerId"
+                placeholder="Contoh: 123456789"
+                inputmode="numeric"
+                required
+            >
+
+            <label for="zoneId">Zone ID</label>
+            <input
+                type="text"
+                id="zoneId"
+                placeholder="Contoh: 1234"
+                inputmode="numeric"
+                required
+            >
+
+            <label for="customerName">Nama pelanggan</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Masukkan nama anda"
+                required
+            >
+
+            <label for="customerPhone">Nombor WhatsApp</label>
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Contoh: 0123456789"
+                inputmode="tel"
+                required
+            >
+
+            <div class="order-note">
+                ⚠️ Pastikan Player ID dan Zone ID betul.
+                AtokieStore tidak bertanggungjawab atas kesilapan
+                maklumat yang diberikan pelanggan.
+            </div>
+
+
+<!-- PAYMENT SECTION -->
+
+<div id="paymentPanel" class="payment-panel" hidden>
+
+    <h3>💳 PAYMENT DETAILS</h3>
+
+    <p class="payment-description">
+        Scan QR di bawah untuk membuat pembayaran DuitNow.
+    </p>
+
+    <div class="payment-total">
+        <span>JUMLAH BAYARAN</span>
+        <h2 id="paymentAmount">RM0.00</h2>
+    </div>
+
+    <div class="qr-container">
+        <img src="qrcode.png" alt="AtokieStore DuitNow QR">
+    </div>
+
+    <p class="qr-instruction">
+        1. Buka aplikasi bank atau e-wallet.<br>
+        2. Scan QR AtokieStore.<br>
+        3. Pastikan jumlah bayaran betul.<br>
+        4. Selesaikan pembayaran.
+    </p>
+
+    <label for="paymentProof">
+        MUAT NAIK BUKTI PEMBAYARAN
+    </label>
+
+    <input
+        type="file"
+        id="paymentProof"
+        accept="image/png,image/jpeg,image/webp"
+    >
+
+    <img
+        id="proofPreview"
+        class="proof-preview"
+        alt="Preview bukti pembayaran"
+        hidden
+    >
+
+    <button type="button" id="sendOrderBtn" class="submit-btn">
+        SEND ORDER TO WHATSAPP →
+    </button>
+
+    <p class="payment-warning">
+        Pesanan hanya akan diproses selepas pembayaran
+        disahkan oleh pihak AtokieStore.
+    </p>
+
+</div>
+
+<button type="submit" id="paymentStartBtn" class="submit-btn">
+    CONTINUE TO PAYMENT →
+</button>
+
+
+        </form>
+    </div>
+</section>
+
+
+        <section class="about" id="about">
+            <span class="tag">WHY ATOKIESTORE?</span>
+            <h2>YOUR GAME.<br><span>OUR PRIORITY.</span></h2>
+            <p>
+                AtokieStore menyediakan pengalaman
+                pembelian Diamond Mobile Legends yang
+                mudah dan mesra pelanggan.
+            </p>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>NEED <span>HELP?</span></h2>
+            <p>Hubungi kami jika anda mempunyai pertanyaan.</p>
+            <a href="mailto:atokiestore@example.com" class="primary-btn">
+                CONTACT US
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">ATOKIE<span>STORE</span></a>
+        <p>© 2026 AtokieStore. All rights reserved.</p>
+        <small>
+            Mobile Legends: Bang Bang is a trademark of its respective owner.
+            AtokieStore is an independent top-up store.
+        </small>
+        <p><a href="admin.html" style="color:#ff8a1d;text-decoration:none;font-size:.8rem">Admin</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
